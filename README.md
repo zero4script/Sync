@@ -1,2 +1,1 @@
-# Sync
-Sync Projects
+No Configured Yet
